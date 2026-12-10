@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#190B32"/>
+      <stop offset="100%" stop-color="#090414"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="68%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#glow)"/>
+
+  <!-- Window Header -->
+  <rect x="28" y="24" width="744" height="552" rx="16" fill="#0D061B" stroke="#7E22CE" stroke-opacity="0.45" stroke-width="1.5"/>
+  <path d="M28 40 C28 31 35 24 44 24 H756 C765 24 772 31 772 40 V68 H28 Z" fill="#170B2E"/>
+  <circle cx="54" cy="46" r="6" fill="#F87171"/>
+  <circle cx="74" cy="46" r="6" fill="#FBBF24"/>
+  <circle cx="94" cy="46" r="6" fill="#34D399"/>
+  <text x="122" y="51" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#E9D5FF">AEGIS — Cyber Threat Intelligence &amp; Investigation</text>
+  <rect x="615" y="34" width="136" height="24" rx="12" fill="#7C3AED" fill-opacity="0.28" stroke="#A855F7" stroke-opacity="0.5"/>
+  <text x="683" y="50" font-family="monospace" font-size="11" font-weight="600" fill="#D8B4FE" text-anchor="middle">ZERO-FETCH SAFE</text>
+
+  <!-- Left Column: Risk Score + Intel Sources -->
+  <rect x="48" y="92" width="232" height="218" rx="12" fill="#150A2B" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <text x="68" y="120" font-family="monospace" font-size="11" fill="#A78BFA">EXPLAINABLE RISK SCORE</text>
+
+  <!-- Gauge -->
+  <circle cx="164" cy="202" r="56" fill="none" stroke="#2E1065" stroke-width="12"/>
+  <circle cx="164" cy="202" r="56" fill="none" stroke="url(#accent)" stroke-width="12" stroke-dasharray="308 352" stroke-linecap="round" transform="rotate(-90 164 202)"/>
+  <text x="164" y="205" font-family="system-ui, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF" text-anchor="middle">88</text>
+  <text x="164" y="226" font-family="monospace" font-size="11" font-weight="700" fill="#F87171" text-anchor="middle">CRITICAL</text>
+  <text x="164" y="288" font-family="monospace" font-size="11" fill="#94A3B8" text-anchor="middle">PhiUSIIL ML: 0.94 (+35 pts)</text>
+
+  <!-- Intel Feed Cards -->
+  <rect x="48" y="328" width="232" height="224" rx="12" fill="#150A2B" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <text x="68" y="356" font-family="monospace" font-size="11" fill="#A78BFA">MULTI-SOURCE INTEL</text>
+
+  <rect x="64" y="372" width="200" height="44" rx="8" fill="#1E103A"/>
+  <text x="78" y="391" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">VirusTotal v3</text>
+  <text x="78" y="407" font-family="monospace" font-size="10.5" fill="#F87171">14 malicious engines</text>
+
+  <rect x="64" y="426" width="200" height="44" rx="8" fill="#1E103A"/>
+  <text x="78" y="445" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">abuse.ch URLhaus</text>
+  <text x="78" y="461" font-family="monospace" font-size="10.5" fill="#FBBF24">Status: Online payload</text>
+
+  <rect x="64" y="480" width="200" height="44" rx="8" fill="#1E103A"/>
+  <text x="78" y="499" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">AbuseIPDB v2</text>
+  <text x="78" y="515" font-family="monospace" font-size="10.5" fill="#C084FC">Confidence: 92%</text>
+
+  <!-- Right Column: Interactive Threat Graph -->
+  <rect x="300" y="92" width="452" height="328" rx="12" fill="#130826" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <text x="322" y="120" font-family="monospace" font-size="11" fill="#A78BFA">THREAT GRAPH &amp; CAMPAIGN DNA</text>
+  <text x="640" y="120" font-family="monospace" font-size="11" fill="#34D399">MITRE: T1566</text>
+
+  <!-- Graph Edges -->
+  <line x1="524" y1="254" x2="395" y2="188" stroke="#A855F7" stroke-width="2" stroke-opacity="0.65"/>
+  <line x1="524" y1="254" x2="660" y2="190" stroke="#A855F7" stroke-width="2" stroke-opacity="0.65"/>
+  <line x1="524" y1="254" x2="412" y2="346" stroke="#38BDF8" stroke-width="2" stroke-dasharray="5 4" stroke-opacity="0.7"/>
+  <line x1="524" y1="254" x2="646" y2="346" stroke="#F87171" stroke-width="2" stroke-opacity="0.7"/>
+  <line x1="395" y1="188" x2="660" y2="190" stroke="#7C3AED" stroke-width="1.5" stroke-dasharray="4 4" stroke-opacity="0.5"/>
+
+  <!-- Graph Nodes -->
+  <circle cx="524" cy="254" r="34" fill="#3B0764" stroke="#C084FC" stroke-width="2.5"/>
+  <text x="524" y="250" font-family="monospace" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">URL</text>
+  <text x="524" y="266" font-family="monospace" font-size="9.5" fill="#D8B4FE" text-anchor="middle">Score 88</text>
+
+  <circle cx="395" cy="188" r="24" fill="#1E103A" stroke="#A855F7" stroke-width="2"/>
+  <text x="395" y="192" font-family="monospace" font-size="10" fill="#FFFFFF" text-anchor="middle">Domain</text>
+
+  <circle cx="660" cy="190" r="24" fill="#1E103A" stroke="#A855F7" stroke-width="2"/>
+  <text x="660" y="194" font-family="monospace" font-size="10" fill="#FFFFFF" text-anchor="middle">IPv4</text>
+
+  <circle cx="412" cy="346" r="24" fill="#0F172A" stroke="#38BDF8" stroke-width="2"/>
+  <text x="412" y="350" font-family="monospace" font-size="10" fill="#E0F2FE" text-anchor="middle">SHA256</text>
+
+  <circle cx="646" cy="346" r="26" fill="#2A0A18" stroke="#F87171" stroke-width="2"/>
+  <text x="646" y="350" font-family="monospace" font-size="10" fill="#FECACA" text-anchor="middle">T1566</text>
+
+  <!-- Bottom Right: AI Summary & Exports -->
+  <rect x="300" y="438" width="452" height="114" rx="12" fill="#150A2B" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <text x="322" y="466" font-family="monospace" font-size="11" fill="#A78BFA">ASK AEGIS [E1] CITATION SUMMARY &amp; EXPORTS</text>
+  <text x="322" y="492" font-family="system-ui, sans-serif" font-size="12" fill="#CBD5E1">Credential-harvesting URL flagged by 14 engines [E1] &amp; ML model [E2].</text>
+  <rect x="322" y="508" width="94" height="26" rx="6" fill="#7C3AED" fill-opacity="0.35"/>
+  <text x="369" y="525" font-family="monospace" font-size="10.5" fill="#FFFFFF" text-anchor="middle">STIX 2.1</text>
+  <rect x="428" y="508" width="94" height="26" rx="6" fill="#7C3AED" fill-opacity="0.35"/>
+  <text x="475" y="525" font-family="monospace" font-size="10.5" fill="#FFFFFF" text-anchor="middle">PDF Report</text>
+  <rect x="534" y="508" width="112" height="26" rx="6" fill="#7C3AED" fill-opacity="0.35"/>
+  <text x="590" y="525" font-family="monospace" font-size="10.5" fill="#FFFFFF" text-anchor="middle">SIEM Queries</text>
+</svg>

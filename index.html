@@ -5,70 +5,581 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="Portfolio of Isha Javed, a Computer Science student aimed at building strong fundamentals in C++, Java, and Modern Web Development.">
+        content="Portfolio of Isha Javed — B.S. Computer Science student at MUET and Aspiring AI &amp; Cybersecurity Professional.">
     <meta name="author" content="Isha Javed">
-    <meta name="keywords"
-        content="Isha Javed, Computer Science, Portfolio, Software Developer, Java, C++, Web Development">
-
-    <title>Isha Javed | Computer Science Student & Developer</title>
+    <meta name="theme-color" content="#110720">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Isha Javed | Aspiring AI &amp; Cybersecurity Professional">
+    <meta property="og:description" content="B.S. Computer Science student at MUET and Aspiring AI &amp; Cybersecurity Professional.">
+    <meta property="og:image" content="images/profile.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Isha Javed | Aspiring AI &amp; Cybersecurity Professional">
+    <meta name="twitter:description" content="Explore AEGIS Threat Intelligence, CI/CD Security Pipeline, Applied ML, and Certifications.">
+    <title>Isha Javed | Aspiring AI &amp; Cybersecurity Professional</title>
 
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/interactive.css">
     <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
-
-    <!-- Font Awesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 
 <body>
-
-    <!-- Header / Navigation -->
+    <!-- Fixed Header (Figma Header.tsx) -->
     <header>
-        <a href="index.html" class="logo">ISHA.</a>
-        <nav>
-            <ul>
-                <li><a href="about.html">About</a></li>
-                <li><a href="skills.html">Skills</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="certifications.html">Certifications</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
+        <div class="nav-inner">
+            <a href="#home" class="logo">
+                <img src="images/favicon.svg" alt="Isha Javed Logo" class="logo-svg">
+                <span>Isha Javed</span>
+            </a>
+
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#certifications">Certifications</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-right">
+                <a href="https://drive.google.com/file/d/1dsYbGORG_pw5K3g_P8ptsKZxzYp9YIuy/view?usp=sharing"
+                    target="_blank" rel="noopener noreferrer" class="nav-pill-btn">
+                    <span>View CV</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.72rem;"></i>
+                </a>
+                <button class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
     </header>
 
     <main>
-        <!-- Hero Section -->
-        <section id="hero" class="visible">
-            <div class="hero-content">
-                <h1 class="hero-title">Isha Javed</h1>
-                <h2 class="hero-subtitle">Computer Science Student | Aspiring Software Developer</h2>
-                <p class="hero-desc">
-                    focused on building strong fundamentals in programming, data structures, and logical
-                    problem-solving.
-                    Developing software solutions using C++, Java, and modern web technologies through hands-on projects
-                    and certified coursework.
-                </p>
-                <div class="cta-group">
-                    <a href="projects.html" class="btn btn-primary">View Projects</a>
-                    <a href="contact.html" class="btn btn-secondary">Contact Me</a>
+        <!-- Hero / Banner Section (Figma Banner.tsx) -->
+        <section id="home">
+            <div class="container">
+                <div class="banner-top">
+                    <div class="avatar-stage">
+                        <img src="images/figma/me-glow.png" alt="" class="avatar-glow" aria-hidden="true">
+                        <img src="images/profile.jpg" alt="Isha Javed — Computer Science Student" class="avatar-img">
+                    </div>
+
+                    <div class="banner-headline-wrap">
+                        <div class="hello-callout">
+                            <img src="images/figma/arrow.png" alt="" class="hello-arrow" aria-hidden="true">
+                            <p class="hello-text">Hello! I Am <span>Isha Javed</span></p>
+                        </div>
+
+                        <p class="banner-kicker">A Computer Science Student who</p>
+                        <h1 class="banner-title">
+                            Builds systems from the
+                            <br>
+                            <span class="cover-highlight">
+                                <img src="images/figma/circle.png" alt="" class="cover-circle" aria-hidden="true">
+                                <span class="cover-word">inside</span>
+                            </span>
+                            out...
+                        </h1>
+                        <p class="banner-subquote">
+                            Because understanding how systems work behind the scenes is where real engineering begins.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="banner-bottom">
+                    <p class="typing-line">
+                        I am an <span class="typing-role">Aspiring AI &amp; Cybersecurity Professional</span>
+                    </p>
+                    <p class="current-role-line">
+                        <span>B.S. Computer Science ·</span>
+                        <span class="role-highlight">MUET Jamshoro</span>
+                        <span>· 2025 – 2029</span>
+                    </p>
+                    <p class="banner-bio">
+                        I'm a Computer Science student who believes that understanding technology goes beyond simply learning how to use it. I want to understand how systems are designed, how they work behind the scenes, and how they can be made smarter, safer, and more reliable.
+                    </p>
+
+                    <div class="banner-actions">
+                        <a href="#projects" class="btn-purple">
+                            <span>Explore Projects</span>
+                            <i class="fa-solid fa-arrow-down" style="font-size: 0.8rem;"></i>
+                        </a>
+                        <a href="https://drive.google.com/file/d/1dsYbGORG_pw5K3g_P8ptsKZxzYp9YIuy/view?usp=sharing"
+                            target="_blank" rel="noopener noreferrer" class="btn-outline">
+                            <i class="fa-regular fa-file-lines"></i>
+                            <span>View CV</span>
+                        </a>
+                        <a href="https://drive.google.com/file/d/19Qi5_CVrnrokSFlBoUHmQojytIT5xGJV/view?usp=sharing"
+                            target="_blank" rel="noopener noreferrer" class="btn-outline">
+                            <i class="fa-solid fa-award"></i>
+                            <span>Certificates</span>
+                        </a>
+                        <a href="https://github.com/Isha-Bajwa" target="_blank" rel="noopener noreferrer" class="btn-outline">
+                            <i class="fa-brands fa-github"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/isha-javed-675735387/" target="_blank" rel="noopener noreferrer" class="btn-outline">
+                            <i class="fa-brands fa-linkedin"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                    </div>
                 </div>
             </div>
+        </section>
 
+        <!-- Work Experience & Core Focus (Figma Experience.tsx) -->
+        <section id="experience" class="section-pad">
+            <div class="container">
+                <h2 class="section-heading">Work Experience &amp; Focus</h2>
+
+                <div class="exp-grid">
+                    <div class="exp-card reveal">
+                        <img src="images/figma/card-1.png" alt="SOC Analyst Intern" class="exp-icon">
+                        <div>
+                            <div class="exp-meta">2026 · TechBiz Security Academy · CERT-2026-00198</div>
+                            <h3>SOC Analyst Intern (Blue Team)</h3>
+                            <p>Completed all practical laboratories, hands-on blue-team assessments, and security investigation projects; awarded the certificate with distinction.</p>
+                            <a href="https://drive.google.com/file/d/19Qi5_CVrnrokSFlBoUHmQojytIT5xGJV/view?usp=sharing"
+                                target="_blank" rel="noopener noreferrer" class="exp-link">VIEW CREDENTIAL →</a>
+                        </div>
+                    </div>
+
+                    <div class="exp-card reveal">
+                        <img src="images/figma/card-2.png" alt="BCG GenAI Simulation" class="exp-icon">
+                        <div>
+                            <div class="exp-meta">Dec 2025 · Boston Consulting Group (BCG)</div>
+                            <h3>GenAI Virtual Experience</h3>
+                            <p>Built a Financial AI Chatbot in Python using NLP and machine learning that answers natural-language financial queries with structured, context-aware responses.</p>
+                            <a href="#projects" class="exp-link">EXPLORE WORK →</a>
+                        </div>
+                    </div>
+
+                    <div class="exp-card reveal">
+                        <img src="images/figma/card-3.png" alt="B.S. Computer Science at MUET" class="exp-icon">
+                        <div>
+                            <div class="exp-meta">Aug 2025 – Aug 2029 · MUET Jamshoro</div>
+                            <h3>B.S. Computer Science</h3>
+                            <p>Studying programming, data structures &amp; algorithms, machine learning, web development, and practical system security.</p>
+                            <a href="#about" class="exp-link">LEARN MORE →</a>
+                        </div>
+                    </div>
+
+                    <div class="exp-card reveal">
+                        <img src="images/figma/card-4.png" alt="Software and DevSecOps Engineering" class="exp-icon">
+                        <div>
+                            <div class="exp-meta">Python · C++ · DevSecOps · ML</div>
+                            <h3>Software &amp; Hackathon Builds</h3>
+                            <p>Transforming ideas into working solutions across hackathons and internships—from AEGIS threat intel to automated CI/CD security gates.</p>
+                            <a href="#projects" class="exp-link">VIEW PROJECTS →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About & Skills Orbit (Figma About.tsx) -->
+        <section id="about" class="section-pad">
+            <div class="container">
+                <div class="about-statement reveal">
+                    <p class="lead">
+                        Focused on <span>Artificial Intelligence, System Security, and Software Development</span>,
+                    </p>
+                    <p class="sub">
+                        exploring machine learning, intelligent applications, Python, C++, application &amp; network security, and continuous hands-on engineering.
+                    </p>
+                </div>
+
+                <div class="about-illustration reveal">
+                    <img src="images/skills-orbit.svg" alt="Isha Javed Technical Skills Ecosystem">
+                </div>
+
+                <div class="skills-pill-grid reveal">
+                    <div class="skill-group">
+                        <h3>Security &amp; Operations</h3>
+                        <div class="skill-pills">
+                            <span class="skill-pill">SOC Operations</span>
+                            <span class="skill-pill">Threat Intel</span>
+                            <span class="skill-pill">MITRE ATT&amp;CK</span>
+                            <span class="skill-pill">STIX 2.1</span>
+                            <span class="skill-pill">Semgrep</span>
+                            <span class="skill-pill">Trivy</span>
+                            <span class="skill-pill">Gitleaks</span>
+                            <span class="skill-pill">Linux &amp; Networking</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3>Cloud &amp; DevSecOps</h3>
+                        <div class="skill-pills">
+                            <span class="skill-pill">AWS ECR / S3</span>
+                            <span class="skill-pill">AWS Inspector</span>
+                            <span class="skill-pill">GitHub Actions</span>
+                            <span class="skill-pill">GitHub OIDC</span>
+                            <span class="skill-pill">Docker</span>
+                            <span class="skill-pill">FastAPI</span>
+                            <span class="skill-pill">Flask</span>
+                            <span class="skill-pill">Streamlit</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3>AI, ML &amp; Data</h3>
+                        <div class="skill-pills">
+                            <span class="skill-pill">scikit-learn</span>
+                            <span class="skill-pill">NumPy &amp; SciPy</span>
+                            <span class="skill-pill">pandas</span>
+                            <span class="skill-pill">NLP (TF-IDF)</span>
+                            <span class="skill-pill">OpenCV &amp; OCR</span>
+                            <span class="skill-pill">Gemini API</span>
+                            <span class="skill-pill">NetworkX</span>
+                            <span class="skill-pill">MATLAB</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3>Languages &amp; CS</h3>
+                        <div class="skill-pills">
+                            <span class="skill-pill">Python</span>
+                            <span class="skill-pill">C++</span>
+                            <span class="skill-pill">Java</span>
+                            <span class="skill-pill">JavaScript</span>
+                            <span class="skill-pill">SQL / SQLite</span>
+                            <span class="skill-pill">DSA &amp; OOP</span>
+                            <span class="skill-pill">Pytest</span>
+                            <span class="skill-pill">Git &amp; GitHub</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects (Figma Projects.tsx Overlapping Frosted Glass) -->
+        <section id="projects" class="section-pad">
+            <div class="container-wide">
+                <h2 class="section-heading">Featured Projects</h2>
+
+                <!-- Featured 1: AEGIS -->
+                <div class="featured-project-item reveal">
+                    <div class="featured-project-row">
+                        <div class="project-text-col">
+                            <p class="project-kicker">Featured Project · Build City Hackathon 2026</p>
+                            <h3 class="project-name">AEGIS — AI Cyber Threat Intelligence Platform</h3>
+
+                            <div class="project-glass-box">
+                                <p>
+                                    Unifies suspicious URLs, domains, IPs, hashes, phishing emails, and logs into evidence-backed investigations using VirusTotal, URLhaus, and AbuseIPDB—paired with a 21-feature RandomForest phishing classifier (zero-fetch safety), interactive NetworkX Threat Graph, MITRE ATT&amp;CK mapping, and STIX 2.1 / PDF exports.
+                                </p>
+                                <div class="project-tech-row">
+                                    <span class="project-tech-chip">Python</span>
+                                    <span class="project-tech-chip">FastAPI</span>
+                                    <span class="project-tech-chip">Streamlit</span>
+                                    <span class="project-tech-chip">scikit-learn</span>
+                                    <span class="project-tech-chip">NetworkX</span>
+                                    <span class="project-tech-chip">MITRE ATT&amp;CK</span>
+                                </div>
+                            </div>
+
+                            <div class="project-action-links">
+                                <a href="https://ckyx4g6cwqv7qvcpuqgxph.streamlit.app/" target="_blank" rel="noopener noreferrer" class="project-action-link">
+                                    <i class="fa-solid fa-globe"></i>
+                                    <span>Live App</span>
+                                </a>
+                                <a href="https://docs.google.com/videos/d/16Muzp9ZarKJLBW6aLC2FG-q2khWGambrHiFM_78xRhc/play?usp=sharing" target="_blank" rel="noopener noreferrer" class="project-action-link">
+                                    <i class="fa-solid fa-play"></i>
+                                    <span>Demo Video</span>
+                                </a>
+                                <a href="https://github.com/Isha-Bajwa/Aegis" target="_blank" rel="noopener noreferrer" class="project-action-link">
+                                    <i class="fa-brands fa-github"></i>
+                                    <span>GitHub</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="project-visual-col">
+                            <div class="project-visual-frame">
+                                <img src="images/projects/aegis-preview.svg" alt="AEGIS Threat Intelligence Dashboard Mockup" class="project-mockup-img">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Featured 2: Automated Security Pipeline (Alternating) -->
+                <div class="featured-project-item reveal">
+                    <div class="featured-project-row reverse">
+                        <div class="project-text-col">
+                            <p class="project-kicker">Featured Project · Hacktoberfest Hackathon 2026</p>
+                            <h3 class="project-name">Automated Security Scanning CI/CD Pipeline</h3>
+
+                            <div class="project-glass-box">
+                                <p>
+                                    DevSecOps CI/CD pipeline built with Team CodeCrafters that shifts security left by running Semgrep (SAST), Trivy (SCA &amp; container), npm audit, and Gitleaks on every commit. A Python policy gate blocks Critical/High findings, generates HTML dashboards, and deploys verified images to Amazon ECR, Inspector, and S3 via keyless GitHub OIDC.
+                                </p>
+                                <div class="project-tech-row">
+                                    <span class="project-tech-chip">GitHub Actions</span>
+                                    <span class="project-tech-chip">Semgrep</span>
+                                    <span class="project-tech-chip">Trivy</span>
+                                    <span class="project-tech-chip">Gitleaks</span>
+                                    <span class="project-tech-chip">Docker</span>
+                                    <span class="project-tech-chip">AWS ECR / S3</span>
+                                </div>
+                            </div>
+
+                            <div class="project-action-links">
+                                <a href="https://github.com/Isha-Bajwa/automated-security-pipeline" target="_blank" rel="noopener noreferrer" class="project-action-link">
+                                    <i class="fa-brands fa-github"></i>
+                                    <span>View Repository</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="project-visual-col">
+                            <div class="project-visual-frame">
+                                <img src="images/projects/pipeline-preview.svg" alt="Automated Security Scanning CI/CD Pipeline Diagram" class="project-mockup-img">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Featured 3: SmartMail -->
+                <div class="featured-project-item reveal">
+                    <div class="featured-project-row">
+                        <div class="project-text-col">
+                            <p class="project-kicker">Featured Project · Applied AI &amp; Privacy</p>
+                            <h3 class="project-name">SmartMail — Privacy-First AI Email Agent</h3>
+
+                            <div class="project-glass-box">
+                                <p>
+                                    Direct IMAP/SMTP Gmail assistant that automatically categorizes inbox messages, summarizes long threads, and drafts context-aware replies using Google Gemini 2.5 Flash—while keeping all user credentials strictly local in a .env file.
+                                </p>
+                                <div class="project-tech-row">
+                                    <span class="project-tech-chip">Python</span>
+                                    <span class="project-tech-chip">Streamlit</span>
+                                    <span class="project-tech-chip">Gemini 2.5 Flash</span>
+                                    <span class="project-tech-chip">IMAP / SMTP</span>
+                                </div>
+                            </div>
+
+                            <div class="project-action-links">
+                                <a href="https://github.com/Isha-Bajwa" target="_blank" rel="noopener noreferrer" class="project-action-link">
+                                    <i class="fa-brands fa-github"></i>
+                                    <span>GitHub Profile</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="project-visual-col">
+                            <div class="project-visual-frame">
+                                <img src="images/projects/smartmail-preview.svg" alt="SmartMail AI Email Agent Interface Mockup" class="project-mockup-img">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- More Repositories Filter Grid -->
+                <div class="more-projects-wrap">
+                    <h2 class="section-heading" style="font-size: clamp(1.65rem, 3vw, 2.25rem); margin-bottom: 1.75rem;">
+                        More Projects &amp; Repositories
+                    </h2>
+
+                    <div class="filter-bar" role="group" aria-label="Filter additional projects">
+                        <button type="button" class="filter-btn active" data-filter="all">All</button>
+                        <button type="button" class="filter-btn" data-filter="ai">AI &amp; ML</button>
+                        <button type="button" class="filter-btn" data-filter="software">Web &amp; Software</button>
+                    </div>
+
+                    <div class="projects-grid">
+                        <!-- Populated dynamically by js/script.js -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications -->
+        <section id="certifications" class="section-pad">
+            <div class="container">
+                <h2 class="section-heading">Certifications &amp; Distinctions</h2>
+
+                <div class="cert-grid">
+                    <article class="cert-card highlight reveal">
+                        <div class="cert-top">
+                            <span>Sep 2026</span>
+                            <span class="cert-badge">With Distinction</span>
+                        </div>
+                        <h3>SOC Analyst Internship</h3>
+                        <div class="cert-issuer">TechBiz Security Academy · ID: CERT-2026-00198</div>
+                        <p>Completed all practical blue-team laboratories, hands-on assessments, and investigation projects.</p>
+                    </article>
+
+                    <article class="cert-card highlight reveal">
+                        <div class="cert-top">
+                            <span>Dec 2025</span>
+                            <span class="cert-badge">Top Performer</span>
+                        </div>
+                        <h3>Generative AI Application Developer</h3>
+                        <div class="cert-issuer">NCEAC – HEC Generative AI Training</div>
+                        <p>Recognized as Top Performer for designing and building applied Generative AI workflows.</p>
+                    </article>
+
+                    <article class="cert-card reveal">
+                        <div class="cert-top"><span>Jan 2026</span></div>
+                        <h3>Cybersecurity Awareness &amp; Presenting Data</h3>
+                        <div class="cert-issuer">HP LIFE (HP Foundation)</div>
+                        <p>Foundational security awareness principles and structured technical data communication.</p>
+                    </article>
+
+                    <article class="cert-card reveal">
+                        <div class="cert-top"><span>Dec 2025</span></div>
+                        <h3>GenAI Job Simulation</h3>
+                        <div class="cert-issuer">BCG X (Forage)</div>
+                        <p>Built a context-aware Financial AI Chatbot in Python using NLP and machine learning.</p>
+                    </article>
+
+                    <article class="cert-card reveal">
+                        <div class="cert-top"><span>Nov 2025</span></div>
+                        <h3>Google AI Essentials</h3>
+                        <div class="cert-issuer">Google (Coursera)</div>
+                        <p>Core AI workflows, prompt engineering, and responsible AI practices.</p>
+                    </article>
+
+                    <article class="cert-card reveal">
+                        <div class="cert-top"><span>2025</span></div>
+                        <h3>CS50x &amp; Stanford Code in Place</h3>
+                        <div class="cert-issuer">Harvard University · Stanford University</div>
+                        <p>Algorithmic problem solving, C, Python, SQL, and building the KeySprint GUI analyzer.</p>
+                    </article>
+                </div>
+
+                <div class="cert-actions">
+                    <a href="https://drive.google.com/file/d/19Qi5_CVrnrokSFlBoUHmQojytIT5xGJV/view?usp=sharing"
+                        target="_blank" rel="noopener noreferrer" class="btn-purple">
+                        <span>View Certificate Archive</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.8rem;"></i>
+                    </a>
+                    <a href="https://drive.google.com/file/d/1dsYbGORG_pw5K3g_P8ptsKZxzYp9YIuy/view?usp=sharing"
+                        target="_blank" rel="noopener noreferrer" class="btn-outline">
+                        <i class="fa-regular fa-file-lines"></i>
+                        <span>View CV / Resume</span>
+                    </a>
+                </div>
+            </div>
         </section>
     </main>
 
-    <footer>
-        <div class="footer-content">
-            <h2>Isha Javed</h2>
-            <p>Computer Science Student | Aspiring Software Developer</p>
-            <div class="footer-links">
-                <a href="about.html">About</a>
-                <a href="projects.html">Projects</a>
-                <a href="contact.html">Contact</a>
+    <!-- Footer / Contact (Figma Footer + Interactive Message Form) -->
+    <footer id="contact">
+        <div class="container">
+            <h2 class="section-heading">Contact</h2>
+
+            <div class="contact-grid">
+                <div class="contact-info-panel reveal">
+                    <h3>Let&apos;s Connect</h3>
+                    <p>
+                        I'm still at the beginning of my journey, but I'm intentional about every step I take. My goal is to become an engineer who doesn't just build technology but understands its impact, security, and potential.
+                    </p>
+
+                    <div class="contact-direct-list">
+                        <div class="contact-direct-item">
+                            <div class="contact-direct-left">
+                                <i class="fa-regular fa-envelope"></i>
+                                <div>
+                                    <div class="contact-direct-label">Email</div>
+                                    <a href="mailto:ishabajwa001@gmail.com" class="contact-direct-value">ishabajwa001@gmail.com</a>
+                                </div>
+                            </div>
+                            <button type="button" class="nav-pill-btn" style="background: transparent; cursor: pointer;" data-copy="ishabajwa001@gmail.com">
+                                <i class="fa-regular fa-copy"></i> Copy
+                            </button>
+                        </div>
+
+                        <div class="contact-direct-item">
+                            <div class="contact-direct-left">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <div>
+                                    <div class="contact-direct-label">Location</div>
+                                    <span class="contact-direct-value">Hyderabad, Sindh, Pakistan</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-circles">
+                        <a href="https://github.com/Isha-Bajwa" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="GitHub" title="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/isha-javed-675735387/" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="LinkedIn" title="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://drive.google.com/file/d/1dsYbGORG_pw5K3g_P8ptsKZxzYp9YIuy/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="View CV" title="Resume / CV">
+                            <i class="fa-regular fa-file-lines"></i>
+                        </a>
+                        <a href="https://drive.google.com/file/d/19Qi5_CVrnrokSFlBoUHmQojytIT5xGJV/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="Certificates" title="Certificate Archive">
+                            <i class="fa-solid fa-award"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form-panel reveal">
+                    <h3>Send a Message</h3>
+                    <p class="contact-form-sub">
+                        Write a message below to email me directly at <span style="color: var(--purple-300);">ishabajwa001@gmail.com</span>.
+                    </p>
+
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="contact-name">Your Name</label>
+                                <input id="contact-name" type="text" placeholder="Jane Doe" required>
+                            </div>
+                            <div class="form-field">
+                                <label for="contact-email">Your Email</label>
+                                <input id="contact-email" type="email" placeholder="jane@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-field">
+                            <label for="contact-subject">Subject</label>
+                            <input id="contact-subject" type="text" placeholder="Internship, Collaboration, or Project Inquiry">
+                        </div>
+                        <div class="form-field">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message" rows="4" placeholder="Write your message here..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-purple" style="align-self: flex-start; border: none; cursor: pointer;">
+                            <i class="fa-regular fa-paper-plane"></i>
+                            <span>Send Message</span>
+                        </button>
+
+                        <div id="form-status" class="form-status" role="status">
+                            <span>Your email draft is ready! Choose how you&apos;d like to send it:</span>
+                            <div class="form-status-actions">
+                                <a id="gmail-compose-link" href="#" target="_blank" rel="noopener noreferrer" class="nav-pill-btn">
+                                    <i class="fa-regular fa-envelope"></i> Open in Gmail
+                                </a>
+                                <a id="mailto-compose-link" href="#" class="nav-pill-btn">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Open Email App
+                                </a>
+                            </div>
+                        </div>
+                    </form>
+                </div>
             </div>
-            <p>&copy; 2026 Isha Javed. All Rights Reserved.</p>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Isha Javed. Hyderabad, Sindh, Pakistan.</p>
+                <div class="footer-bottom-links">
+                    <a href="https://github.com/Isha-Bajwa" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://www.linkedin.com/in/isha-javed-675735387/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://drive.google.com/file/d/1dsYbGORG_pw5K3g_P8ptsKZxzYp9YIuy/view?usp=sharing" target="_blank" rel="noopener noreferrer">CV</a>
+                    <a href="https://drive.google.com/file/d/19Qi5_CVrnrokSFlBoUHmQojytIT5xGJV/view?usp=sharing" target="_blank" rel="noopener noreferrer">Certificates</a>
+                </div>
+            </div>
         </div>
     </footer>
+
+    <button type="button" class="back-to-top" aria-label="Back to top" title="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
 
     <script src="js/script.js"></script>
 </body>

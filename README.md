@@ -1,81 +1,47 @@
-# 🌿 Isha Javed | Earthy Harmony Portfolio
+# Isha Javed — Computer Science Portfolio
 
-A premium, interactive, and high-performance portfolio website built for **Isha Javed**, a Computer Science student and Aspiring Software Developer. This project showcases a blend of modern web aesthetics with clean, efficient code, featuring a bespoke **Earthy Harmony** design system.
+A responsive, zero-dependency static portfolio built for **Isha Javed**, a B.S. Computer Science student at Mehran University of Engineering and Technology (MUET). Adapted from the `#110720` Figma cosmic-purple template with custom project architecture/UI previews, scroll-spy navigation, and category filtering.
 
----
-
-## ✨ Features and User Experience
-
-### 🍃 Earthy Harmony Theme
-A sophisticated visual identity using a deep forest green and sand-beige palette. The design balances nature-inspired professional elegance with high-tech interactivity.
-
-- **Dynamic Particle Background**: A custom-coded HTML5 Canvas system creating a delicate, floating sand-particle effect.
-- **Interactive Typing Logic**: A smooth, character-by-character typing effect for the hero professional titles.
-- **Glassmorphism UI**: High-end frosted glass effects on project cards and navigation headers.
-- **Responsive Design**: Fully optimized for all devices, including mobile and high-resolution desktops.
-- **Smooth Transitions**: GPU-accelerated scroll animations for a fluid browsing experience.
-
----
-
-## 🚀 Live Demo
-Experience the live portfolio at:  
-👉 **[ishajaved-portfolio.netlify.app](https://ishajaved-portfolio.netlify.app)**
-
----
-
-## 📂 Project Architecture
-
-The project is structured for high performance and zero-dependency operation:
+## Project Structure
 
 ```text
-isha_javed_portfolio/
+isha_javed_portfolio-main/
 ├── css/
-│   ├── style.css          # Core Design System (Layout, Colors, Typography)
-│   └── interactive.css    # Interactive Layer (Animations, Particles)
+│   ├── style.css          # Core #110720 Figma design system & responsive rules
+│   └── interactive.css    # Selection & toast notification styles
+├── images/
+│   ├── profile.jpg        # Hero profile portrait
+│   ├── favicon.svg        # Custom IJ monogram favicon
+│   ├── skills-orbit.svg   # Custom skills ecosystem orbit
+│   ├── figma/             # Visual accents (glow, arrow, circle, 3D cards)
+│   └── projects/          # Custom project UI previews (AEGIS, CI/CD, SmartMail)
 ├── js/
-│   └── script.js          # Logic (Typing effect, Canvas Particles, Embedded Data)
-├── images/                # Optimized Visual Assets (Favicon, etc.)
-├── index.html             # Homepage / Hero
-├── about.html             # Professional Bio
-├── skills.html            # Technical Proficiency
-├── projects.html          # Dynamic Project Showcase
-├── certifications.html    # Professional Honors
-└── contact.html           # Functional Contact Experience
+│   └── script.js          # Scroll-spy, progress bar, project filters, copy toast
+├── index.html             # Complete single-page portfolio
+├── .gitignore             # Clean deployment exclusions
+└── README.md
 ```
 
----
+## Deploy (Zero Build Step)
 
-## 🛠️ Technical Stack
+Because this is a pure static HTML/CSS/JS site with relative asset paths, it deploys directly with no build command required:
 
-- **Modern Web**: Semantic HTML5 & CSS3 (Flexbox/Grid).
-- **Core Logic**: Vanilla JavaScript (ES6+).
-- **Interactivity**: HTML5 Canvas API for background simulation.
-- **Performance**: Zero-dependency architecture with embedded data for offline/local file support.
-- **Aesthetics**: Custom-curated color palette and premium typography (Outfit & Playfair Display).
+- **GitHub Pages**: Push to a GitHub repository → *Settings → Pages → Deploy from branch (`main` / root)*.
+- **Netlify**: Drag and drop the folder or connect the repository (Publish directory: `.`, Build command: *(leave blank)*).
+- **Vercel**: Import the repository as *Other / Static* (Output directory: `.`).
 
----
+### Local Preview
 
-## ⚙️ How to Run
+```bash
+python -m http.server 8080
+```
 
-Since the project uses embedded data for its project showcase, it is **fully portable** and can be viewed directly from the local file system.
+Then open `http://localhost:8080/index.html`.
 
-1. **Clone/Download** this repository.
-2. Open `index.html` in any modern web browser.
-3. No local server is required for development or preview.
+## Connect
 
----
-
-## 📬 Contact Functionality
-
-The contact page features a robust UI system including:
-1. **Interactive Form**: Simulates submission logic with real-time UI feedback.
-2. **User Experience**: Dynamic button states (e.g., "Sending...") and clear success confirmations.
-3. **Connectivity**: Integrated links to LinkedIn, GitHub, and direct Email.
-
----
-
-## ⚖️ License
-This project is the professional portfolio of **Isha Javed**. It is intended for showcase and personal use. Feel free to use the code structure as inspiration for your own digital home.
-
----
-*Created with care by Isha Javed*
+- **GitHub**: [github.com/Isha-Bajwa](https://github.com/Isha-Bajwa)
+- **LinkedIn**: [linkedin.com/in/isha-javed-675735387](https://www.linkedin.com/in/isha-javed-675735387/)
+- **CV / Resume**: [View CV on Google Drive](https://drive.google.com/file/d/1dsYbGORG_pw5K3g_P8ptsKZxzYp9YIuy/view?usp=sharing)
+- **Certificates**: [View Certificate Archive](https://drive.google.com/file/d/19Qi5_CVrnrokSFlBoUHmQojytIT5xGJV/view?usp=sharing)
+- **Email**: `ishabajwa001@gmail.com`

@@ -1,4 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <rect width="100" height="100" fill="#0A0908"/>
-  <text x="50" y="70" font-family="serif" font-size="60" font-weight="bold" fill="#A99270" text-anchor="middle">IJ</text>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#220D3D"/>
+      <stop offset="100%" stop-color="#110720"/>
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C084FC"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="22" fill="url(#bgGrad)"/>
+  <rect x="4" y="4" width="92" height="92" rx="18" fill="none" stroke="url(#purpleGrad)" stroke-width="2.5" stroke-opacity="0.7"/>
+  <text x="50" y="63" font-family="'Poppins', system-ui, sans-serif" font-size="38" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="-1">IJ</text>
 </svg>
