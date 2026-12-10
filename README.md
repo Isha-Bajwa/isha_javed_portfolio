@@ -42,6 +42,6 @@ Then open `http://localhost:8080/index.html`.
 
 - **GitHub**: [github.com/Isha-Bajwa](https://github.com/Isha-Bajwa)
 - **LinkedIn**: [linkedin.com/in/isha-javed-675735387](https://www.linkedin.com/in/isha-javed-675735387/)
-- **CV / Resume**: [View CV on Google Drive](https://drive.google.com/file/d/1dsYbGORG_pw5K3g_P8ptsKZxzYp9YIuy/view?usp=sharing)
+- **CV / Resume**: [View CV on Google Drive](https://drive.google.com/file/d/1D8G_C4IUxmQCAVu00biIcN0ieT9omW17/view?usp=sharing)
 - **Certificates**: [View Certificate Archive](https://drive.google.com/file/d/19Qi5_CVrnrokSFlBoUHmQojytIT5xGJV/view?usp=sharing)
 - **Email**: `ishabajwa001@gmail.com`
